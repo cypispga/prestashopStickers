@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<module>
+    <name>productstickers</name>
+    <displayName><![CDATA[Naklejki na zdjęciach produkt&oacute;w]]></displayName>
+    <version><![CDATA[1.0.0]]></version>
+    <description><![CDATA[Naklejki w pięciu pozycjach dopasowywane według kategorii, marek, produkt&oacute;w, cech i atrybut&oacute;w.]]></description>
+    <author><![CDATA[cypis.net]]></author>
+    <tab><![CDATA[advertising_marketing]]></tab>
+	<confirmUninstall><![CDATA[Odinstalowanie usunie reguły naklejek. Obrazy pozostaną w katalogu modułu.]]></confirmUninstall>
+    <is_configurable>1</is_configurable>
+    <need_instance>1</need_instance>
+</module>
